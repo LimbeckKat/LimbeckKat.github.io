@@ -16,7 +16,7 @@ My main research goal is to use topological machine learning and geometric stati
 
 **K. Limbeck**, N. Häusermann, M. Carrasco, G. Wolf<sup>‡</sup>, B. Rieck<sup>‡</sup>: [Diversity Curves for Graph Representation Learning](https://arxiv.org/abs/2605.06466), ECML PKDD Workshop on Mining and Learning with Graphs, 2026
 
-M. F. Mueller, A.-M. Cujba, D. Romanovskaia, C. J. Cohen, C. A. Bright, C. Lance, C. Ramírez-Suástegui, D. C. Strobl, H. Yuan, J. Hulsen, J. Naas, **K. Limbeck**, K. H. Kock, L. Halle, R. Knoll, R. Kfuri-Rubens, S. Aguilar-Fernández, S. Parikh, V. A. Shitov, W. Said, M. Kasper, S. J. B. Snelling, S. A. Teichmann, G. Reynolds, S. Prabhakar, A.-C. Villani, F. J. Theis, M. D. Luecken: [Building optimized single-cell reference atlases with scAtlasTb](https://www.biorxiv.org/content/10.64898/2026.07.30.741695v1), Preprint, 2026
+M. F. Mueller, A.-M. Cujba, D. Romanovskaia, C. J. Cohen, C. A. Bright, C. Lance, C. Ramírez-Suástegui, D. C. Strobl, H. Yuan, J. Hulsen, J. Naas, **K. Limbeck**, K. H. Kock, L. Halle, R. Knoll, R. Kfuri-Rubens, S. Aguilar-Fernández, S. Parikh, V. A. Shitov, W. Said, M. Kasper, S. J. B. Snelling, S. A. Teichmann, G. Reynolds, S. Prabhakar, A.-C. Villani, F. J. Theis, M. D. Luecken: [Building Optimized Single-Cell Reference Atlases with scAtlasTb](https://www.biorxiv.org/content/10.64898/2026.07.30.741695v1), Preprint, 2026
 
 **K. Limbeck**, and B. Rieck: [Detecting Spatial Dependence in Transcriptomics Data using Vectorised Persistence Diagrams](https://arxiv.org/abs/2409.03575), Research in Computational Topology 3, Association for Women in Mathematics Springer Series, Springer Nature, 2026 (in press)
 
