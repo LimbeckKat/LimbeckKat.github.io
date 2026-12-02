@@ -14,6 +14,8 @@ My main research goal is to use topological machine learning and geometric stati
 
 ### Publications
 
+**K. Limbeck**, N. Häusermann, M. Carrasco, G. Wolf<sup>‡</sup>, B. Rieck<sup>‡</sup>: [Diversity Curves for Graph Representation Learning](https://neurips.cc/virtual/2026/loc/paris/poster/154536), Advances in Neural Information Processing Systems, Volume 39, 2026 (in press)
+
 **K. Limbeck**, N. Häusermann, M. Carrasco, G. Wolf<sup>‡</sup>, B. Rieck<sup>‡</sup>: [Diversity Curves for Graph Representation Learning](https://arxiv.org/abs/2605.06466), ECML PKDD Workshop on Mining and Learning with Graphs, 2026
 
 M. F. Mueller, A.-M. Cujba, D. Romanovskaia, C. J. Cohen, C. A. Bright, C. Lance, C. Ramírez-Suástegui, D. C. Strobl, H. Yuan, J. Hulsen, J. Naas, **K. Limbeck**, K. H. Kock, L. Halle, R. Knoll, R. Kfuri-Rubens, S. Aguilar-Fernández, S. Parikh, V. A. Shitov, W. Said, M. Kasper, S. J. B. Snelling, S. A. Teichmann, G. Reynolds, S. Prabhakar, A.-C. Villani, F. J. Theis, M. D. Luecken: [Building Optimized Single-Cell Reference Atlases with scAtlasTb](https://www.biorxiv.org/content/10.64898/2026.07.30.741695v1), Preprint, 2026
@@ -29,6 +31,7 @@ M. F. Mueller, A.-M. Cujba, D. Romanovskaia, C. J. Cohen, C. A. Bright, C. Lance
 R. Andreeva, **K. Limbeck**, B. Rieck<sup>‡</sup>, and R. Sarkar<sup>‡</sup>: [Metric Space Magnitude and Generalisation in Neural Networks](https://arxiv.org/abs/2305.05611), Proceedings of the 2nd Annual Workshop on Topology, Algebra, and Geometry in Machine Learning (TAG-ML), Number 221, pp. 242–253, 2023
 
 ### Activities
+* **NeurIPS 2026.** Paris. [Poster Presentation](https://neurips.cc/virtual/2026/loc/paris/poster/154536). 9-13 December 2026
 * **ECML PKDD Workshop on Mining and Learning with Graphs (MLG) 2026.** Naples. [Poster Presentation](https://mlg-europe.github.io/2026/). 11 September 2026
 * **MLS Workshop.** Stuttgart. Invited Talk and Poster Presentation. 29 July 2026
 * **Symposium on Geometry Processing 2026.** Bern. [Poster Presentation](https://sgp26.org/). 29 June - 3 July 2026
@@ -58,5 +61,4 @@ R. Andreeva, **K. Limbeck**, B. Rieck<sup>‡</sup>, and R. Sarkar<sup>‡</sup>
 💻 [GitHub](https://github.com/LimbeckKat)<br>
 📄 [Google Scholar](https://scholar.google.com/citations?user=76ZpmpIAAAAJ&hl=en) <br>
 📘 [LinkedIn](https://www.linkedin.com/in/katharina-limbeck/) <br>
-ℹ️ [CV](https://github.com/LimbeckKat/LimbeckKat.github.io/raw/3e70c245f2daf908a8a6a4a81e3050106be3bca5/Katharina_Limbeck_CV.pdf) <br>
 📧 katharina [dot] limbeck [at] helmholtz-munich [dot] de
